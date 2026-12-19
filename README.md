@@ -2,13 +2,13 @@
 
 Mobile core: EPC/IMS/CS, Diameter, user plane, NMS.
 
-Public project boards for the LTE/EPC, IMS, CS, Diameter, user-plane, and NMS work. Each board has a timeline, shipped features, bugs fixed, todos, and in-progress items.
+Public project boards for large-scale enterprise mobile core work: LTE/EPC, IMS, CS, Diameter, user plane, and NMS. Each board has a timeline, shipped features, bugs fixed, todos, and in-progress items.
 
 ## Boards
 
 | Project | Board |
 | --- | --- |
-| Pretty5GS | [Timeline, features, bugs, todos](https://github.com/users/arayeji/projects/2) |
+| Pretty5GS | [Large-scale enterprise EPC work log](https://github.com/users/arayeji/projects/2) |
 | PrettyNMS | [Timeline, features, bugs, todos](https://github.com/users/arayeji/projects/8) |
 | Kamailio IMS | [Timeline, features, bugs, todos](https://github.com/users/arayeji/projects/3) |
 | OsmoMSC | [Timeline, features, bugs, todos](https://github.com/users/arayeji/projects/4) |
