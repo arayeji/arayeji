@@ -1,5 +1,7 @@
 # Mobile core work logs
 
+Mobile core: EPC/IMS/CS, Diameter, user plane, NMS.
+
 Public project boards for the LTE/EPC, IMS, CS, Diameter, user-plane, and NMS work. Each board has a timeline, shipped features, bugs fixed, todos, and in-progress items.
 
 ## Boards
