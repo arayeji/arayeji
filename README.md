@@ -12,6 +12,7 @@ Public project boards for large-scale enterprise mobile core work: LTE/EPC, IMS,
 | --- | --- |
 | Pretty5GS | [Large-scale enterprise EPC work log: 1 million+ subscribers, 40 Gb+ on a single node](https://github.com/users/arayeji/projects/2) |
 | PrettyNMS | [Single point of trace for the whole mobile core ecosystem](https://github.com/users/arayeji/projects/8) |
+| PrettyIWF | [Timeline, features, bugs, todos](https://github.com/users/arayeji/projects/9) |
 | Kamailio IMS | [Timeline, features, bugs, todos](https://github.com/users/arayeji/projects/3) |
 | OsmoMSC | [Timeline, features, bugs, todos](https://github.com/users/arayeji/projects/4) |
 | OsmoSGSN | [Timeline, features, bugs, todos](https://github.com/users/arayeji/projects/5) |
